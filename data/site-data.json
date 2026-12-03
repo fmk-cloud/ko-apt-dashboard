@@ -3,8 +3,8 @@
     "status": "live",
     "provider": "seoul_gyeonggi_official",
     "source_verified": true,
-    "updated_at": "2026-11-11T17:20:00+09:00",
-    "current_month": "2026-10",
+    "updated_at": "2026-12-04T06:24:43+09:00",
+    "current_month": "2026-11",
     "min_month": "2024-01",
     "loaded_regions": [
       "종로구",
@@ -38,11 +38,11 @@
       "화성시",
       "광명시"
     ],
-    "complex_count": 2159,
+    "complex_count": 2160,
     "minimum_households": 300,
     "metadata_status": "refreshed",
     "refreshed_from": "2024-01",
-    "metadata_checked_at": "2026-11-11T17:13:00+09:00",
+    "metadata_checked_at": "2026-12-04T06:17:19+09:00",
     "older_history_frozen": false,
     "schedule": "매월 1일 04:00 Asia/Seoul",
     "sources": {
@@ -61,137 +61,137 @@
       "jeonse": "https://data.seoul.go.kr/dataList/OA-21276/A/1/datasetView.do"
     },
     "far_verified_count": 871,
-    "jeonse_rows": 274706,
+    "jeonse_rows": 280847,
     "jeonse_from": "2024-01",
-    "jeonse_to": "2026-10",
+    "jeonse_to": "2026-11",
     "feature_update": {
       "status": "success",
-      "checked_at": "2026-11-11T17:19:53+09:00"
+      "checked_at": "2026-12-04T06:24:36+09:00"
     },
     "region_feature_counts": {
       "종로구": {
         "far_verified": 7,
-        "jeonse_rows": 1359
+        "jeonse_rows": 1381
       },
       "중구": {
         "far_verified": 3,
-        "jeonse_rows": 2816
+        "jeonse_rows": 2864
       },
       "용산구": {
         "far_verified": 14,
-        "jeonse_rows": 3815
+        "jeonse_rows": 3921
       },
       "성동구": {
         "far_verified": 27,
-        "jeonse_rows": 11945
+        "jeonse_rows": 12175
       },
       "광진구": {
         "far_verified": 23,
-        "jeonse_rows": 3991
+        "jeonse_rows": 4080
       },
       "동대문구": {
         "far_verified": 26,
-        "jeonse_rows": 6866
+        "jeonse_rows": 7059
       },
       "중랑구": {
         "far_verified": 26,
-        "jeonse_rows": 4156
+        "jeonse_rows": 4209
       },
       "성북구": {
         "far_verified": 63,
-        "jeonse_rows": 7718
+        "jeonse_rows": 7874
       },
       "강북구": {
         "far_verified": 16,
-        "jeonse_rows": 2155
+        "jeonse_rows": 2213
       },
       "도봉구": {
         "far_verified": 24,
-        "jeonse_rows": 5537
+        "jeonse_rows": 5643
       },
       "노원구": {
         "far_verified": 65,
-        "jeonse_rows": 12197
+        "jeonse_rows": 12447
       },
       "은평구": {
         "far_verified": 41,
-        "jeonse_rows": 4923
+        "jeonse_rows": 5016
       },
       "서대문구": {
         "far_verified": 29,
-        "jeonse_rows": 6457
+        "jeonse_rows": 6585
       },
       "마포구": {
         "far_verified": 50,
-        "jeonse_rows": 12090
+        "jeonse_rows": 12355
       },
       "양천구": {
         "far_verified": 30,
-        "jeonse_rows": 12623
+        "jeonse_rows": 12938
       },
       "강서구": {
         "far_verified": 54,
-        "jeonse_rows": 12624
+        "jeonse_rows": 12947
       },
       "구로구": {
         "far_verified": 57,
-        "jeonse_rows": 7535
+        "jeonse_rows": 7667
       },
       "금천구": {
         "far_verified": 10,
-        "jeonse_rows": 2348
+        "jeonse_rows": 2392
       },
       "영등포구": {
         "far_verified": 41,
-        "jeonse_rows": 11364
+        "jeonse_rows": 11561
       },
       "동작구": {
         "far_verified": 39,
-        "jeonse_rows": 7179
+        "jeonse_rows": 7299
       },
       "관악구": {
         "far_verified": 22,
-        "jeonse_rows": 4148
+        "jeonse_rows": 4230
       },
       "서초구": {
         "far_verified": 51,
-        "jeonse_rows": 12672
+        "jeonse_rows": 12922
       },
       "강남구": {
         "far_verified": 56,
-        "jeonse_rows": 13775
+        "jeonse_rows": 14011
       },
       "송파구": {
         "far_verified": 40,
-        "jeonse_rows": 19306
+        "jeonse_rows": 19754
       },
       "강동구": {
         "far_verified": 57,
-        "jeonse_rows": 14792
+        "jeonse_rows": 15247
       },
       "성남시": {
         "far_verified": 0,
-        "jeonse_rows": 22492,
+        "jeonse_rows": 23262,
         "new_renewal_classification": false
       },
       "과천시": {
         "far_verified": 0,
-        "jeonse_rows": 2530,
+        "jeonse_rows": 2593,
         "new_renewal_classification": false
       },
       "안양시": {
         "far_verified": 0,
-        "jeonse_rows": 14029,
+        "jeonse_rows": 14339,
         "new_renewal_classification": false
       },
       "화성시": {
         "far_verified": 0,
-        "jeonse_rows": 20352,
+        "jeonse_rows": 20812,
         "new_renewal_classification": false
       },
       "광명시": {
         "far_verified": 0,
-        "jeonse_rows": 10912,
+        "jeonse_rows": 11051,
         "new_renewal_classification": false
       }
     },
@@ -280,12 +280,6 @@
       {
         "id": "A46182002",
         "name": "태평선경아파트",
-        "region": "성남시",
-        "reason": "여러 지번/세부 단지 합산 세대수: 각각 300세대 이상인지 확인 필요"
-      },
-      {
-        "id": "A10027692",
-        "name": "위례더힐55",
         "region": "성남시",
         "reason": "여러 지번/세부 단지 합산 세대수: 각각 300세대 이상인지 확인 필요"
       },
@@ -522,6 +516,12 @@
         "name": "동탄메타폴리스아파트",
         "region": "화성시",
         "reason": "여러 지번/세부 단지 합산 세대수: 각각 300세대 이상인지 확인 필요"
+      },
+      {
+        "id": "A10025183",
+        "name": "동탄2 풍림아이원아파트",
+        "region": "화성시",
+        "reason": "여러 지번/세부 단지 합산 세대수: 각각 300세대 이상인지 확인 필요"
       }
     ],
     "scope_label": "서울 25구 · 경기 5시",
@@ -576,206 +576,207 @@
       "만세구"
     ],
     "gyeonggi_refresh": {
-      "from": "2025-11",
-      "to": "2026-10",
+      "from": "2025-12",
+      "to": "2026-11",
       "history_preserved": true,
       "cache_max_hours": 48,
       "new_complexes": 1
     },
-    "seoul_jeonse_to": "2026-10",
+    "seoul_jeonse_to": "2026-11",
     "kapt_metadata_download": {
-      "metadata_date": "2026-11-06",
-      "url": "https://www.k-apt.go.kr/board/getFileDownload.do?seq=136912&boardType=03",
-      "sha256": "b932592eac73695fa156f17bc59a7278ce9fe39a881efe14d966de7f3f90dbe9",
-      "rows": 21774,
-      "checked_at": "2026-11-11T15:36:05+09:00"
+      "metadata_date": "2026-12-04",
+      "url": "https://www.k-apt.go.kr/board/getFileDownload.do?seq=137561&boardType=03",
+      "sha256": "ae3f76e79c13f7da25bd6b864eae4ee69499192b38f3fe0830d6e37796346fae",
+      "rows": 21820,
+      "checked_at": "2026-12-04T05:03:39+09:00"
     }
   },
   "_storage": {
     "format": "regional-js-v1",
     "parts": [
       {
-        "file": "regions/region-00-dfbd58d2b6d7.js",
-        "sha256": "dfbd58d2b6d74e9cdc03ede74d3f34f6a8c401f400cfc17e7cb2c57f2d1019bb",
+        "file": "regions/region-00-1dfbaf6bf0d1.js",
+        "sha256": "1dfbaf6bf0d1ec4a1a6130cfb157f89c44e47887bc2bff7dc1ba24008499fe7b",
         "region": "종로구",
         "count": 10
       },
       {
-        "file": "regions/region-01-c4484852b9c2.js",
-        "sha256": "c4484852b9c2a56b87fdceb9c10086b355a05cc6d6cdb1557e5a3bceae65b414",
+        "file": "regions/region-01-ef1cb78a9a49.js",
+        "sha256": "ef1cb78a9a498402a244bb7c07a081b1d2f19b91ef414debb3b87e39ba86b689",
         "region": "중구",
         "count": 14
       },
       {
-        "file": "regions/region-02-e2a33027ff3c.js",
-        "sha256": "e2a33027ff3c1d658bba3f21a07f0fefecac344228792c213aeac0050271d4db",
+        "file": "regions/region-02-6da36293ee17.js",
+        "sha256": "6da36293ee176a5fe4029961b81df6ec2f729aa3f0577f9f7dfc5ae593b71733",
         "region": "용산구",
         "count": 32
       },
       {
-        "file": "regions/region-03-cb90000e8dd6.js",
-        "sha256": "cb90000e8dd616973ae74cf8d183019cc5a913f331a9f51b42cfa2b53cef4e0a",
+        "file": "regions/region-03-6219df1fd38f.js",
+        "sha256": "6219df1fd38f0f1ca7d5c5acd43309cb82a3f695c28de13584858d48be229293",
         "region": "성동구",
         "count": 61
       },
       {
-        "file": "regions/region-04-5af60b75b763.js",
-        "sha256": "5af60b75b76339b0ae8b92b05eacf3fb5813ee36d9357bf7c9139422ba15b26e",
+        "file": "regions/region-04-3f350bd8e0d1.js",
+        "sha256": "3f350bd8e0d168919cb07e600c03e66d99baa8ea19354d1982c3643210ceec70",
         "region": "광진구",
         "count": 33
       },
       {
-        "file": "regions/region-05-a19dd742c1cd.js",
-        "sha256": "a19dd742c1cd69c3251aa56b465d56cdfa8a6f670e5ce3d3e0e50b7da1dd1db1",
+        "file": "regions/region-05-fcdf2543000e.js",
+        "sha256": "fcdf2543000e05e0f477c7d010b5cca3bada3262374e0a94b09e7f053f62e063",
         "region": "동대문구",
         "count": 62
       },
       {
-        "file": "regions/region-06-bbc99eb5ca70.js",
-        "sha256": "bbc99eb5ca7015c2fd1de5c61493fd6b8d0899e2b31a62d9719e8909385ec036",
+        "file": "regions/region-06-6d0a93123d70.js",
+        "sha256": "6d0a93123d70e97251c2505c74725edbb7eb4deda53e832b3ca03dbeddf33815",
         "region": "중랑구",
         "count": 45
       },
       {
-        "file": "regions/region-07-2e82c034990b.js",
-        "sha256": "2e82c034990b7cd4791685718c607217ec8112fb1beed3bdb49df497eb99bbb3",
+        "file": "regions/region-07-ff6cb0e0294f.js",
+        "sha256": "ff6cb0e0294f6eef0fdce24017c86ff092fe18012aa155fd527163bb37a43f06",
         "region": "성북구",
         "count": 78
       },
       {
-        "file": "regions/region-08-9f4a436b497a.js",
-        "sha256": "9f4a436b497aae98570cc0235f0ed1129c2665a016e680b2c7286d365b497f8e",
+        "file": "regions/region-08-7612ad207d5c.js",
+        "sha256": "7612ad207d5c2e81254e89163ceba8b3c31d83f986ab881ff0ef3ea3b75dd8d1",
         "region": "강북구",
         "count": 21
       },
       {
-        "file": "regions/region-09-1ce4755f9545.js",
-        "sha256": "1ce4755f95453e19d6ef179e8710d00bd980929cdead0b01f2b4a8f7bde09318",
+        "file": "regions/region-09-4a69f71207b2.js",
+        "sha256": "4a69f71207b2209830a9470db650ed4ce379487037762f97c8a7475eb744e4af",
         "region": "도봉구",
         "count": 55
       },
       {
-        "file": "regions/region-10-894a7345818e.js",
-        "sha256": "894a7345818e362c14769f8512eb75739c42ae7a76f91d7f98e44cd3e14f9dee",
+        "file": "regions/region-10-0bd9736cebe7.js",
+        "sha256": "0bd9736cebe7f657a3b4f5f59da6d37045dc24045dd45b2b81113516d2607240",
         "region": "노원구",
         "count": 127
       },
       {
-        "file": "regions/region-11-697be5cf6f28.js",
-        "sha256": "697be5cf6f28e1c5afb0ec749e6272dce64b153e48eeea74cfe1d0d7533def2c",
+        "file": "regions/region-11-9a60049f5a05.js",
+        "sha256": "9a60049f5a05a7f3b09c6c265bbb77f5d5e5ef26e081bbd6184780a55376bbac",
         "region": "은평구",
         "count": 64
       },
       {
-        "file": "regions/region-12-66fab540a454.js",
-        "sha256": "66fab540a4543246776c17c7833c146a4f66ae85630d87a23c83826d08c1c630",
+        "file": "regions/region-12-6a2d1a29172d.js",
+        "sha256": "6a2d1a29172d364acc47edef4c194f8922b8005dd30abea947a43fb97bb810a2",
         "region": "서대문구",
         "count": 45
       },
       {
-        "file": "regions/region-13-ad47b5149515.js",
-        "sha256": "ad47b514951596bc60082061ea972593c87526b005272b8329344072ea9d3e3f",
+        "file": "regions/region-13-4f66e447511f.js",
+        "sha256": "4f66e447511f547be3ccfcfc61755902473bb288dbdbb6377f7261b623a14e10",
         "region": "마포구",
         "count": 65
       },
       {
-        "file": "regions/region-14-1644d312253e.js",
-        "sha256": "1644d312253ec8c969b73ce0517617816551076c5abec05dfeb6f5c1047dc11a",
+        "file": "regions/region-14-9fc0e09e53b2.js",
+        "sha256": "9fc0e09e53b28bfb39d579b638143ab4e17af83496d9aa7e6bd51e3ec9e48e28",
         "region": "양천구",
         "count": 62
       },
       {
-        "file": "regions/region-15-711da3df3276.js",
-        "sha256": "711da3df3276b5320dafe424d28068188aa1aca8e91c3ca0b04bfd53aefb0a27",
+        "file": "regions/region-15-956827171e89.js",
+        "sha256": "956827171e89bbc86966dcbea7f1e63ba39dcd441cf78a056c7293f427244b35",
         "region": "강서구",
         "count": 83
       },
       {
-        "file": "regions/region-16-83a380bc144f.js",
-        "sha256": "83a380bc144faadd9e54bec6210944f585516da7329e26fc9b8d5587f5721fd2",
+        "file": "regions/region-16-de667541b5e7.js",
+        "sha256": "de667541b5e77f06a8bfb90b12582c36c01bbdf19d1f8d73859643d85bf4fc7d",
         "region": "구로구",
         "count": 78
       },
       {
-        "file": "regions/region-17-813580e23f12.js",
-        "sha256": "813580e23f1211fd6a87fd8f6025963b30fd45eca6789dd41a29983d47debe93",
+        "file": "regions/region-17-69539d5d49de.js",
+        "sha256": "69539d5d49de1d17e340dbadb969435a085a87045fdb0398f25224ba954281b9",
         "region": "금천구",
         "count": 17
       },
       {
-        "file": "regions/region-18-bd3f37fe09ea.js",
-        "sha256": "bd3f37fe09eaea8a0dcb9cae57d7fd1b213907d295283c640b5b051ec4bb7701",
+        "file": "regions/region-18-2ac8c0ff3c30.js",
+        "sha256": "2ac8c0ff3c3041f345149c025fa91051fa677aad3b3eaaafbb2767c01f8a6012",
         "region": "영등포구",
         "count": 82
       },
       {
-        "file": "regions/region-19-1f3f8dc1a84a.js",
-        "sha256": "1f3f8dc1a84a14bad1c20f542eef8cba34ed00dbf5a500422acbbbe34d54f13e",
+        "file": "regions/region-19-3adf9e16a001.js",
+        "sha256": "3adf9e16a00141457d9057e471905cd79e827dd1b2e9f13541d816522e3dcd02",
         "region": "동작구",
         "count": 61
       },
       {
-        "file": "regions/region-20-ec5b136f5b1a.js",
-        "sha256": "ec5b136f5b1ae71dbdf47a163baa0954716cdd685fca6dd1bb3a5aff20379680",
+        "file": "regions/region-20-7e2f10938bc5.js",
+        "sha256": "7e2f10938bc50df962cd303110650edec0eeb64ee0786716634c8699e6ea7d21",
         "region": "관악구",
         "count": 32
       },
       {
-        "file": "regions/region-21-b9aa694adac6.js",
-        "sha256": "b9aa694adac69ed9e81cf8ad4d6164742d460cad97df3d58a55e69ba435d322b",
+        "file": "regions/region-21-9ddd88f7220d.js",
+        "sha256": "9ddd88f7220d82ef25475789e75176065cc5a2e348e03b4c6b1c9942386f6336",
         "region": "서초구",
         "count": 92
       },
       {
-        "file": "regions/region-22-5602cde001ab.js",
-        "sha256": "5602cde001abf14606713d1464d94de0494670c510e0c88aadf1bf6c1d3d3c55",
+        "file": "regions/region-22-b6958be96ff8.js",
+        "sha256": "b6958be96ff814eb417f4aee6bd1e3fe4a910a62b2542480ba98b97b497a6326",
         "region": "강남구",
-        "count": 117
+        "count": 118
       },
       {
-        "file": "regions/region-23-4b56502cd895.js",
-        "sha256": "4b56502cd895b880b3ebb876e669e4931e2acf65873f42ecd18f38c69d7bd669",
+        "file": "regions/region-23-30db5e3ef762.js",
+        "sha256": "30db5e3ef76229ce4e3d75e4741021fbf3805b03e1d36b493f3daa24f4be0450",
         "region": "송파구",
         "count": 90
       },
       {
-        "file": "regions/region-24-2260161d8bf8.js",
-        "sha256": "2260161d8bf8048f92de0ac33846299938d866338c0ff6c34515d299590702ba",
+        "file": "regions/region-24-5c96f600a1a3.js",
+        "sha256": "5c96f600a1a38121f3f6a5987bed38b71cddbfec2e8df0c0c51ccd93dc104ca3",
         "region": "강동구",
         "count": 71
       },
       {
-        "file": "regions/region-25-6221cfd9cf97.js",
-        "sha256": "6221cfd9cf976158d271cdb677bec0759036b096d633a0b07f931aa75678e633",
+        "file": "regions/region-25-5ebc06eb66b2.js",
+        "sha256": "5ebc06eb66b2b22de27de95cd460264cc6215fed95d51faf9d226189d6044ad5",
         "region": "성남시",
-        "count": 164
+        "count": 165
       },
       {
-        "file": "regions/region-26-3b44aeb632a2.js",
-        "sha256": "3b44aeb632a2b9faef4f44c4a241959ad5255c1892a7b2973c26e3c2d4fd322e",
+        "file": "regions/region-26-6f30fccdb1b3.js",
+        "sha256": "6f30fccdb1b3337d3c8eedb3ef597ce6c3d83c23b6b06d97296fbeb9b9e5d73e",
         "region": "과천시",
         "count": 15
       },
       {
-        "file": "regions/region-27-28e5525dad3f.js",
-        "sha256": "28e5525dad3f1f48b4a54bf1b19fdb835e0b6672d6ca4cc6ed9ea14233fc6c09",
+        "file": "regions/region-27-6b458856f013.js",
+        "sha256": "6b458856f013bc36f8d4c69cd3d76ef46ed3a407d3b3482bbfb5958c7622f6a1",
         "region": "안양시",
         "count": 133
       },
       {
-        "file": "regions/region-28-7bd5c0a075ce.js",
-        "sha256": "7bd5c0a075ce09e8f5b7c1a24707b63c6e602b1568e21b68765654f51c1e067f",
+        "file": "regions/region-28-83035858efe6.js",
+        "sha256": "83035858efe6d7f52ddd4087a7b5bf731c983baa53d16dc9a4edf5007478bd8d",
         "region": "화성시",
         "count": 295
       },
       {
-        "file": "regions/region-29-12d2e4a82482.js",
-        "sha256": "12d2e4a82482ad602a69a5347764a1f604e8933315cba4fa65de95607e9fc652",
+        "file": "regions/region-29-a354485a132a.js",
+        "sha256": "a354485a132a63d575be616d7342191303234ac01559aef7d27c582073b0a74a",
         "region": "광명시",
-        "count": 55
+        "count": 54
       }
     ],
     "complex_order": [
+      "A10019854",
       "A10023132",
       "A10023162",
       "A10023348",
@@ -1116,7 +1117,6 @@
       "A15190705",
       "A15192201",
       "A10020260",
-      "A10020278",
       "A10020329",
       "A10020377",
       "A10020623",
@@ -1841,6 +1841,7 @@
       "A10027335",
       "A10027369",
       "A10027595",
+      "A10027692",
       "A10027703",
       "A10027704",
       "A10027709",
